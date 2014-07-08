@@ -2,6 +2,6 @@ canadensys-web-theme
 
 Available variables:
 
-| Variable  | Comment|
-| ------------- | ------------- |
-| rc  | Request context, used to access message bundle and Locale  |
+| Variable  | Class | Comment|
+| --------- | ------| ------ |
+| rc |[RequestContex](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/servlet/support/RequestContext.html)  | Request context, used to access message bundle and Locale  |
