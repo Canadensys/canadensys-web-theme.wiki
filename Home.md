@@ -8,4 +8,4 @@ Available variables:
 | --------- | ------| ------ |
 | rc |[RequestContex](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/servlet/support/RequestContext.html)  | used to access message bundle and Locale  |
 | Request |[HttpRequestHashModel](http://freemarker.org/docs/api/freemarker/ext/servlet/HttpRequestHashModel.html) | used to access HTTP request object |
-| page.otherLanguage |Map\<String,String\> | maps other supported language(s) and the corresponding path to display the current page in the alternate language |
+| page.otherLanguage |Map\<String,String\> | maps other supported language(s) and the corresponding path to display the current page in the alternate language(s) |
