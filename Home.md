@@ -7,4 +7,4 @@ Available variables:
 | Variable  | Class | Comment|
 | --------- | ------| ------ |
 | rc |[RequestContex](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/servlet/support/RequestContext.html)  | used to access message bundle and Locale  |
-| rc |[HttpRequestHashModel](http://freemarker.org/docs/api/freemarker/ext/servlet/HttpRequestHashModel.html) | |
+| Request |[HttpRequestHashModel](http://freemarker.org/docs/api/freemarker/ext/servlet/HttpRequestHashModel.html) | used to access HTTP request object |
