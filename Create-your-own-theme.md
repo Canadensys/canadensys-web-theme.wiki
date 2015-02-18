@@ -33,6 +33,10 @@ Files to modify:
  * src/main/webapp/decorators/include/header-div.ftl
  * src/main/webapp/decorators/include/footer.ftl
 
+Adding images:
+ * Create a folder src/main/webapp/images
+ * Refer to this image using `${rc.getContextUrl("/assets/images/myImage.jpg")}`
+
 ## Install your theme
 You can now install your theme locally and use it a compatible project.
 
