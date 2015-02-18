@@ -2,7 +2,7 @@
 
 The first step is to start from the Canadensys theme by cloning it:
 ```bash
-# git clone git@github.com:Canadensys/canadensys-web-theme.git
+git clone git@github.com:Canadensys/canadensys-web-theme.git
 ```
 Then, you should rename the folder `canadensys-web-theme` to reflect your organization/project.
 
