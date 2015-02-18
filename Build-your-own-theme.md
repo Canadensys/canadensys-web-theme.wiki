@@ -1,4 +1,11 @@
-Clone this project: git clone 
+## Starts from Canadensys theme
+
+The first step is to start from the Canadensys theme by cloning it:
+Clone this project: 
+```bash
+# git clone git@github.com:Canadensys/canadensys-web-theme.git
+```
+Then, you should rename the folder `canadensys-web-theme` to reflect your organization/project.
 
 ## Modify the build.xml file
 
