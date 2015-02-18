@@ -29,13 +29,16 @@ All other sections referring to Canadensys can be updated or removed (e.g. `<lic
 
 ## Create your theme
 
-Files to modify:
+Freemarker (.ftl) tempaltes to modify:
  * src/main/webapp/decorators/include/header-div.ftl
  * src/main/webapp/decorators/include/footer.ftl
 
+Languages file to modify:
+ * src/main/resources
+
 Adding images:
  * Create a folder src/main/webapp/images
- * Refer to this image using `${rc.getContextUrl("/assets/images/myImage.jpg")}`
+ * Refer to this image in any `.ftl` file using using `${rc.getContextUrl("/assets/images/myImage.jpg")}`
 
 ## Install your theme
 You can now install your theme locally and use it a compatible project.
