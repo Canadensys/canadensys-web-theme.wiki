@@ -10,7 +10,8 @@ Here is the example for Canadensys:
 <artifactId>canadensys-web-theme</artifactId>
 <version>0.1</version>
 ```
-If you do not plan to publish your artifacts to a public repository, you could remove the `maven-gpg-plugin` section from your `pom.xml` file.
+
+If you do not plan to publish your artifacts to a public repository, you could also remove the `maven-gpg-plugin` section from your `pom.xml` file.
 ```xml
 <plugin>
   <groupId>org.apache.maven.plugins</groupId>
@@ -18,3 +19,4 @@ If you do not plan to publish your artifacts to a public repository, you could r
   ...
 </plugin>
 ```
+All other sections referring to Canadensys can be updated or removed (e.g. `<licenses>`, `<scm>`, `<developers>`).
