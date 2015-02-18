@@ -1,7 +1,6 @@
-## Starts from Canadensys theme
+## Start from Canadensys theme
 
 The first step is to start from the Canadensys theme by cloning it:
-Clone this project: 
 ```bash
 # git clone git@github.com:Canadensys/canadensys-web-theme.git
 ```
@@ -27,3 +26,11 @@ If you do not plan to publish your artifacts to a public repository, you could a
 </plugin>
 ```
 All other sections referring to Canadensys can be updated or removed (e.g. `<licenses>`, `<scm>`, `<developers>`).
+
+## Install your theme
+You can now install your theme locally and use it a compatible project.
+
+From the `web-theme` root folder:
+```bash
+mvn install
+```
