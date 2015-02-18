@@ -27,6 +27,12 @@ If you do not plan to publish your artifacts to a public repository, you could a
 ```
 All other sections referring to Canadensys can be updated or removed (e.g. `<licenses>`, `<scm>`, `<developers>`).
 
+## Create your theme
+
+Files to modify:
+ * src/main/webapp/decorators/include/header-div.ftl
+ * src/main/webapp/decorators/include/footer.ftl
+
 ## Install your theme
 You can now install your theme locally and use it a compatible project.
 
