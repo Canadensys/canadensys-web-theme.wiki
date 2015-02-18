@@ -1,4 +1,4 @@
-canadensys-web-theme
+The `canadensys-web-theme` allows you to create your [own theme](wiki/Create-your-own-theme) to apply on selected Canadensys projects.
 
 Some Freemarker variables are exposed to the theme template to perform various operations.
 
