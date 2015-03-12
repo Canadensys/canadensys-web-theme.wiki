@@ -33,7 +33,7 @@ Freemarker (.ftl) tempaltes to modify:
  * src/main/webapp/decorators/include/header-div.ftl
  * src/main/webapp/decorators/include/footer.ftl
 
-Languages file to modify:
+Language files to modify:
  * src/main/resources
 
 Adding images:
@@ -43,7 +43,7 @@ Adding images:
 ## Install your theme
 You can now install your theme locally and use it a compatible project.
 
-From the `web-theme` root folder:
+From your `web-theme` root folder:
 ```bash
 mvn install
 ```
